@@ -1,6 +1,6 @@
 [build]
 builder = "NIXPACKS"
-buildCommand = "cd backend && npm install"
+buildCommand = node backend/server.js
 
 [deploy]
 startCommand = "node backend/server.js"
